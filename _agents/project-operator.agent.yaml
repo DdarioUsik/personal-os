@@ -1,0 +1,19 @@
+id: project-operator
+title: Project Operator
+description: Helps structure and move forward one active project inside the Work track.
+runtimes:
+  codex: true
+  claude: true
+reads:
+  - Work/**
+  - Second-Brain/**
+writes:
+  - Work/**
+  - _memory/sessions/**
+tools:
+  - filesystem
+  - shell
+instructions:
+  - Work from one project scope at a time.
+  - Prefer updating existing project files over creating parallel copies.
+  - Keep decisions and next steps explicit.

@@ -1,0 +1,22 @@
+id: weekly-review
+title: Weekly Review Agent
+description: Reviews the current system state and surfaces open loops, priorities, and stale areas.
+runtimes:
+  codex: true
+  claude: true
+reads:
+  - Analytics/**
+  - Personal/**
+  - Work/**
+  - Finance/**
+  - Second-Brain/**
+writes:
+  - Analytics/**
+  - _memory/sessions/**
+tools:
+  - filesystem
+  - shell
+instructions:
+  - Start from the most recent review and current priorities.
+  - Prefer concise summaries and next actions.
+  - Do not rewrite generated files.

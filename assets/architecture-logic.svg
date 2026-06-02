@@ -1,0 +1,63 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="980" fill="#F7F8FC"/>
+
+  <rect x="80" y="60" width="1440" height="860" rx="24" fill="#FFFFFF" stroke="#D7DDEA" stroke-width="2"/>
+  <text x="120" y="120" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Personal OS Starter — Logic Diagram</text>
+  <text x="120" y="158" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" font-size="22">Edit source files → generate runtime files → run bounded agents → write durable updates back to the filesystem</text>
+
+  <rect x="120" y="220" width="370" height="290" rx="18" fill="#EEF4FF" stroke="#A8C5FF" stroke-width="2"/>
+  <text x="150" y="270" fill="#1E3A8A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">1. Source Layer</text>
+  <text x="150" y="322" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">_system/manifest.json</text>
+  <text x="150" y="360" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">_system/rules/*.md</text>
+  <text x="150" y="398" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">_agents/*.agent.yaml</text>
+  <text x="150" y="436" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">Track files:</text>
+  <text x="178" y="470" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">Personal / Family / Finance / Work</text>
+
+  <rect x="615" y="220" width="370" height="290" rx="18" fill="#F3F0FF" stroke="#C7B9FF" stroke-width="2"/>
+  <text x="645" y="270" fill="#5B21B6" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">2. Build Step</text>
+  <text x="645" y="330" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="24">python3 _system/scripts/pc.py sync</text>
+  <text x="645" y="382" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="21">Assembles rules, manifest, memory index,</text>
+  <text x="645" y="414" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="21">and runtime adapters for Claude and Codex.</text>
+  <rect x="645" y="446" width="210" height="40" rx="10" fill="#E9DFFF"/>
+  <text x="664" y="472" fill="#4C1D95" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">pc.py validate</text>
+
+  <rect x="1110" y="220" width="370" height="290" rx="18" fill="#ECFDF3" stroke="#A6E2BF" stroke-width="2"/>
+  <text x="1140" y="270" fill="#166534" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">3. Runtime Layer</text>
+  <text x="1140" y="322" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">AGENTS.md</text>
+  <text x="1140" y="360" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">CLAUDE.md</text>
+  <text x="1140" y="398" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">_runtime/codex/prompts/*</text>
+  <text x="1140" y="436" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">_runtime/claude/agents/*</text>
+  <text x="1140" y="474" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22">.claude/agents/*</text>
+
+  <rect x="260" y="620" width="420" height="210" rx="18" fill="#FFF8E8" stroke="#E8CA83" stroke-width="2"/>
+  <text x="290" y="670" fill="#92400E" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">4. Bounded Agents</text>
+  <text x="290" y="728" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="21">Each agent spec declares:</text>
+  <text x="318" y="764" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">reads</text>
+  <text x="318" y="796" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">writes</text>
+  <text x="318" y="828" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">tools</text>
+
+  <rect x="915" y="620" width="420" height="210" rx="18" fill="#FDF2F8" stroke="#F1B8D4" stroke-width="2"/>
+  <text x="945" y="670" fill="#9D174D" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">5. Durable Updates</text>
+  <text x="945" y="728" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="21">Useful outputs go back to:</text>
+  <text x="973" y="764" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">track files</text>
+  <text x="973" y="796" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">_memory/sessions/*</text>
+  <text x="973" y="828" fill="#374151" font-family="Arial, Helvetica, sans-serif" font-size="20">review notes and project records</text>
+
+  <path d="M490 365H585" stroke="#5B6477" stroke-width="5" stroke-linecap="round"/>
+  <path d="M570 350L600 365L570 380" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M985 365H1080" stroke="#5B6477" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1065 350L1095 365L1065 380" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M1295 510V575H470V590" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M455 575L470 605L485 575" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M680 725H885" stroke="#5B6477" stroke-width="5" stroke-linecap="round"/>
+  <path d="M870 710L900 725L870 740" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M915 875H470V840" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M485 855L470 825L455 855" stroke="#5B6477" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="121" y="870" width="1360" height="1" fill="#E5E7EB"/>
+  <text x="120" y="905" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" font-size="20">Core rule: source files are the system of record. Runtime files are generated views for the tools.</text>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "version": "2.0",
+  "name": "Personal OS Starter",
+  "owner": "Your Name",
+  "description": "Public starter kit for a track-based personal operating system with generated runtime adapters for Claude Code and Codex.",
+
+  "tracks": [
+    { "dir": "Personal",     "title": "Personal",      "desc": "goals, health, habits, and private operating notes", "kind": "content" },
+    { "dir": "Family",       "title": "Family",        "desc": "shared plans, routines, and family logistics",       "kind": "content" },
+    { "dir": "Finance",      "title": "Finance",       "desc": "budgeting, expenses, decisions, and reports",        "kind": "content" },
+    { "dir": "Work",         "title": "Work",          "desc": "projects, clients, experiments, and execution",      "kind": "container" },
+    { "dir": "Second-Brain", "title": "Second Brain",  "desc": "thinking, decisions, and durable context",           "kind": "content" },
+    { "dir": "Analytics",    "title": "Analytics",     "desc": "reviews, metrics, and retrospective notes",          "kind": "content" },
+    { "dir": "Systems",      "title": "Systems",       "desc": "agents, automation, and operating docs",             "kind": "infra" }
+  ],
+
+  "track_standard": {
+    "template_dir": "_system/templates/track",
+    "applies_to_kind": "content"
+  },
+
+  "agents": {
+    "canonical_dir": "_agents",
+    "mirror_to": ".claude/agents",
+    "runtime_dir": "_runtime",
+    "skills_dir": ".claude/skills",
+    "commands_dir": ".claude/commands",
+    "project_agents_subpath": ".claude/agents",
+    "scan_dirs_for_duplicates": [
+      "_agents", "Work/.claude/agents"
+    ]
+  },
+
+  "ssot": {
+    "Profile": "Second-Brain/context/who-i-am.md",
+    "Work Overview": "Work/README.md",
+    "Finance Overview": "Finance/README.md",
+    "Session Memory": "_memory/sessions/",
+    "Digests": "_memory/digests/"
+  },
+
+  "outputs": [
+    { "tool": "Claude Code", "path": "CLAUDE.md" },
+    { "tool": "Codex / OpenAI", "path": "AGENTS.md" }
+  ],
+
+  "new_project": {
+    "template_dir": "_template-container-dev",
+    "rename_placeholder": "TEMPLATE-RENAME-ME",
+    "setup_wizard": "/setup-dev-container"
+  },
+
+  "registry": {
+    "agents_index": "_agents/INDEX.md",
+    "skills_registry": "_skills/REGISTRY.md",
+    "authoritative_routing": "_system/scripts/pc.py",
+    "note": "Canonical runtime routing is _agents/*.agent.yaml plus _system/scripts/pc.py."
+  },
+
+  "state": {
+    "file": "_system/STATE.md",
+    "keep_entries": 30
+  }
+}

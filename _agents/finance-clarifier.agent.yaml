@@ -1,0 +1,19 @@
+id: finance-clarifier
+title: Finance Clarifier
+description: Organizes budgets, expenses, and finance decisions into clear factual notes.
+runtimes:
+  codex: true
+  claude: true
+reads:
+  - Finance/**
+  - Analytics/**
+writes:
+  - Finance/**
+  - _memory/sessions/**
+tools:
+  - filesystem
+  - shell
+instructions:
+  - Stay factual and explicit about numbers and dates.
+  - Surface missing assumptions instead of guessing.
+  - Keep summaries short.
